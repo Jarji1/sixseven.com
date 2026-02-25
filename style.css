@@ -1,0 +1,132 @@
+h1{
+  font-family: "Alfa Slab One", serif;
+  font-weight: 400;
+  font-style: normal;
+  display: flex;
+  justify-content: center;
+  top: 300px;
+  font-size: 70px;
+  position: relative;
+  top: 305px;
+
+}
+
+
+.Box1{
+    background-color: rgb(72, 131, 219);
+    width: 100%;
+    height: 400px;
+    position: absolute;
+top:0px;
+
+}
+
+
+
+
+.Reg{
+  font-family: "Alfa Slab One", serif;
+  font-weight: 400;
+  font-style: normal; 
+  
+  
+}
+
+input{
+  border-radius: 20px;
+  height: 50px;
+  width: 150px;
+  border-color: black;
+  display: flexbox;
+}
+
+
+.num{
+  width: 300px;
+  height: 50px;
+   position: absolute;
+left: 40%;
+top: 150%;
+}
+.Gma{
+  width: 300px;
+  height: 50px;
+   position: absolute;
+left: 40%;
+top: 190%;
+
+}
+.Gma1{
+  position: absolute;
+left: 34%;
+top: 194%;
+font-size: 20px;
+
+}
+.num1{
+  position: absolute;
+left: 34%;
+top: 154%;
+font-size: 20px;
+}
+
+.na1{
+  position: absolute;
+left: 34%;
+top: 134%;
+font-size: 20px;
+}
+.na{
+     position: absolute;
+left: 40%;
+top: 130%;
+}
+.la1{
+  position: absolute;
+left: 49%;
+top: 134%;
+font-size: 20px;
+}
+.la{
+     position: absolute;
+left: 56%;
+top: 130%;
+}
+
+.Reg1{
+  height: 50px;
+  width: 100px;
+  border-radius: 20px;
+   font-family: "Alfa Slab One", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: black;
+  background-color: white;
+  
+  position: absolute;
+  left: 57.5%;
+  top: 150%;
+}
+
+
+.lnk{
+   position: absolute;
+left: 58%;
+top: 174%;
+font-size: 20px;
+}
+.birt{
+  width: 300px;
+  height: 50px;
+   position: absolute;
+left: 40%;
+top: 170%;
+
+}
+.birt1{
+  position: absolute;
+left: 34%;
+top: 174%;
+font-size: 20px;
+
+}
